@@ -1,75 +1,198 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official Bio-data of K R Varshitha — Personal, Contact, Educational, and Technical Details.">
     <title>Bio-data | K R Varshitha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
-    <nav>
-        <h2>KR.</h2>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="biodata.html">Bio-data</a>
-        </div>
+    <nav class="navbar" aria-label="Primary navigation">
+        <a href="index.html" class="brand">KR. <span>Varshitha</span></a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+        <ul id="nav-links" class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="biodata.html" class="active">Bio-data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
 
-<section class="biodata">
-    <h1>My Bio-data</h1>
-
-    <img src="assets/profile.webp" alt="K R Varshitha">
-
-    <div class="card">
-        <h2>Personal Details</h2>
-        <p><b>Name:</b> K R Varshitha</p>
-        <p><b>Location:</b> Bengaluru, Karnataka, India</p>
-        <p><b>Email:</b> varshithakrgowda@gmail.com</p>
-        <p><b>Phone:</b> 9844852111</p>
-        <p><b>Date of Birth:</b> Not provided</p>
-        <p><b>Gender:</b> Not provided</p>
+<main>
+    <div class="page-banner">
+        <div class="container">
+            <h1>Bio-data</h1>
+            <p>
+                Structured personal, contact, educational, and technical profile of K R Varshitha.
+            </p>
+            <div class="banner-actions">
+                <button type="button" class="btn secondary" onclick="window.print()">
+                    Print Bio-data
+                </button>
+                <a href="Varshitha_KR_Resume.pdf" download="Varshitha_KR_Resume.pdf" class="btn outline-light">
+                    Download Resume PDF
+                </a>
+            </div>
+        </div>
     </div>
 
-    <div class="card">
-        <h2>Educational Details</h2>
-        <p>B.E. – Information Science & Engineering / CSE</p>
-        <p>Bangalore Institute of Technology, Bengaluru</p>
-        <p>Expected Graduation: 2028</p>
-    </div>
+    <section>
+        <div class="container" style="max-width: 920px;">
+            <article class="card biodata-header-card">
+                <img src="assets/profile.jpg" alt="Profile photograph of K R Varshitha" class="biodata-photo">
+                <div>
+                    <span class="section-eyebrow">Candidate Profile</span>
+                    <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: 1.9rem; margin-bottom: 8px;">K R Varshitha</h2>
+                    <p>
+                        Bachelor of Engineering (B.E.) Undergraduate in Information Science &amp; Engineering / CSE at Bangalore Institute of Technology, Bengaluru (Expected Graduation: 2028).
+                    </p>
+                </div>
+            </article>
 
-    <div class="card">
-        <h2>Technical Skills</h2>
-        <p>Java, Python, C, C++, SQL</p>
-        <p>Database Design & Management</p>
-        <p>SDLC, Data Structures, Problem Solving</p>
-        <p>Data Entry, MS Office, Verbal & Quantitative Reasoning</p>
-    </div>
+            <div class="resume-stack">
+                <article class="card">
+                    <h2 class="resume-block-title">Personal &amp; Contact Information</h2>
+                    <table class="data-table">
+                        <tbody>
+                            <tr>
+                                <th>Full Name</th>
+                                <td>K R Varshitha</td>
+                            </tr>
+                            <tr>
+                                <th>Date of Birth</th>
+                                <td>27 May 2006 (27.05.2006)</td>
+                            </tr>
+                            <tr>
+                                <th>Current Location</th>
+                                <td>Bengaluru, Karnataka, India</td>
+                            </tr>
+                            <tr>
+                                <th>Email Address</th>
+                                <td><a href="mailto:varshithakrgowda@gmail.com">varshithakrgowda@gmail.com</a></td>
+                            </tr>
+                            <tr>
+                                <th>Phone Number</th>
+                                <td><a href="tel:9844852111">9844852111</a></td>
+                            </tr>
+                            <tr>
+                                <th>LinkedIn</th>
+                                <td><a href="https://www.linkedin.com/in/varshitha-kr-b52ab4327" target="_blank" rel="noopener noreferrer">linkedin.com/in/varshitha-kr-b52ab4327</a></td>
+                            </tr>
+                            <tr>
+                                <th>GitHub</th>
+                                <td><a href="https://github.com/varshitha-kr-gowda" target="_blank" rel="noopener noreferrer">github.com/varshitha-kr-gowda</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
 
-    <div class="card">
-        <h2>Projects</h2>
-        <p>Smart Shoes</p>
-        <p>Hospital Management System</p>
-    </div>
+                <article class="card">
+                    <h2 class="resume-block-title">Career Objective</h2>
+                    <p>
+                        Motivated Computer Science undergraduate seeking an entry-level software development internship to apply skills in Java, Python, C/C++, and SQL, and to contribute to real-world projects on an agile team while continuing to build expertise in software development lifecycle practices.
+                    </p>
+                </article>
 
-    <div class="card">
-        <h2>Achievements</h2>
-        <p>Participated in multiple hackathons.</p>
-        <p>Participated in college-level technical projects and coding activities.</p>
-    </div>
+                <article class="card">
+                    <h2 class="resume-block-title">Educational Qualifications</h2>
+                    <table class="data-table">
+                        <tbody>
+                            <tr>
+                                <th>Degree</th>
+                                <td>Bachelor of Engineering (B.E.)</td>
+                            </tr>
+                            <tr>
+                                <th>Branch</th>
+                                <td>Information Science &amp; Engineering / Computer Science &amp; Engineering (CSE)</td>
+                            </tr>
+                            <tr>
+                                <th>Institution</th>
+                                <td>Bangalore Institute of Technology, Bengaluru</td>
+                            </tr>
+                            <tr>
+                                <th>Expected Graduation</th>
+                                <td>2028</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
 
-    <button class="btn" onclick="window.print()">
-        Print Bio-data
-    </button>
-</section>
+                <article class="card">
+                    <h2 class="resume-block-title">Technical Summary</h2>
+                    <table class="data-table">
+                        <tbody>
+                            <tr>
+                                <th>Programming Languages</th>
+                                <td>Java, Python, C, C++</td>
+                            </tr>
+                            <tr>
+                                <th>Databases</th>
+                                <td>SQL, Database Design &amp; Management</td>
+                            </tr>
+                            <tr>
+                                <th>Core Concepts</th>
+                                <td>Software Development Lifecycle (SDLC), Data Structures, Problem Solving</td>
+                            </tr>
+                            <tr>
+                                <th>Other Skills</th>
+                                <td>Data Entry, MS Office, Verbal &amp; Quantitative Reasoning</td>
+                            </tr>
+                            <tr>
+                                <th>Key Projects</th>
+                                <td>Smart Shoes; Hospital Management System</td>
+                            </tr>
+                            <tr>
+                                <th>Achievements &amp; Extracurriculars</th>
+                                <td>
+                                    Participated in multiple hackathons building and presenting functional prototypes under time constraints; engaged in college-level technical projects and coding activities.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+
+                <article class="card">
+                    <h2 class="resume-block-title">Declaration</h2>
+                    <p>
+                        I hereby declare that the details furnished above are true and accurate to the best of my knowledge and belief.
+                    </p>
+                    <div style="margin-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--navy); font-weight: 600;">
+                        <span>Place: Bengaluru, Karnataka</span>
+                        <span>Signature: K R Varshitha</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<button id="backToTop" aria-label="Scroll back to top">&uarr;</button>
 
 <footer>
-    <p>© K R Varshitha</p>
+    <div class="footer-inner">
+        <p>&copy; <span id="year"></span> K R Varshitha &bull; Bangalore Institute of Technology, Bengaluru</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://github.com/varshitha-kr-gowda" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/varshitha-kr-b52ab4327" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+    </div>
 </footer>
 
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
